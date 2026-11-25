@@ -1,0 +1,9 @@
+{
+  "name": "SIEM Reportes · Prueba web",
+  "short_name": "SIEM Reportes",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#181818",
+  "theme_color": "#181818",
+  "description": "Prueba local. Sin cuenta real ni sincronización."
+}

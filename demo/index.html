@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base href="/Siem-Reportes-Webapp/demo/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#181818">
+  <meta name="description" content="SIEM Reportes. Prueba web local sin sincronización.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="data:,">
+  <title>SIEM Reportes · Prueba web</title>
+  <style>html,body{margin:0;background:#181818;color:#f3f3f3;font-family:Arial,sans-serif}#loading{padding:32px;text-align:center}</style>
+</head>
+<body>
+  <div id="loading" role="status">Abriendo SIEM Reportes…</div>
+  <script>window.addEventListener("flutter-first-frame", () => document.getElementById("loading")?.remove());</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
