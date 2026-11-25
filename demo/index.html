@@ -17,5 +17,14 @@
   <div id="loading" role="status">Abriendo SIEM Reportes…</div>
   <script>window.addEventListener("flutter-first-frame", () => document.getElementById("loading")?.remove());</script>
   <script src="flutter_bootstrap.js" async></script>
+<script>
+  if ('serviceWorker' in navigator && window.isSecureContext) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register(new URL('siem-offline.js', document.baseURI), {
+        updateViaCache: 'none'
+      }).catch(error => console.warn('No se pudo preparar el acceso sin conexión.', error));
+    });
+  }
+</script>
 </body>
 </html>

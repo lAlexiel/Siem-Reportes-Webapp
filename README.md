@@ -6,7 +6,7 @@ Versión de prueba de SIEM Reportes para navegador, en modo trabajador.
 
 Los registros y fotos de prueba se guardan en el navegador usado. Cada navegador tiene sus propios datos. Esta versión carece de cuentas reales y sincronización entre dispositivos.
 
-Este repositorio contiene la compilación que sirve GitHub Pages. El código fuente se mantiene en el repositorio privado de SIEM Reportes. Versión de origen: `da43c3635274e11cb70a562f899fc2347a4de2ab`.
+Este repositorio contiene la compilación que sirve GitHub Pages. El código fuente se mantiene en el repositorio privado de SIEM Reportes. Versión de origen: `b95f7d19f21f9a43cfa2543dcd83dd2600d98540`.
 
 Para actualizar la publicación, genera una nueva compilación desde el repositorio de origen con Flutter.
 
@@ -15,3 +15,5 @@ flutter build web --no-web-resources-cdn --pwa-strategy=none --base-href /Siem-R
 ```
 
 Publica el contenido de `build/web` en la raíz de `main` y conserva `.nojekyll`. GitHub Pages sirve la raíz de esa rama.
+
+Antes de publicar, ejecuta "node tool/prepare_offline_web.cjs build/web" en el repositorio de origen. La primera visita con internet prepara la apertura sin conexión.
