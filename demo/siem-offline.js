@@ -1,4 +1,4 @@
-const version = "ce40f07dd4384d418396";
+const version = "57e0fa07fa8b050f87de";
 const files = [
   [
     "assets/AssetManifest.bin",
@@ -114,7 +114,7 @@ const files = [
   ],
   [
     "main.dart.js",
-    "sha256-Ppg7OF9i828gdZwW+UOcIXav6Oe6zzHFveAzyI1sFow="
+    "sha256-9KNIyo/LueRM5VGVn2mZhlOHKIHnFjbG8fr/mD7EgHE="
   ],
   [
     "manifest.json",

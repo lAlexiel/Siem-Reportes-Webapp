@@ -6,7 +6,7 @@ Versión de prueba de SIEM Reportes para navegador, en modo trabajador.
 
 Los registros y fotos de prueba se guardan en el navegador usado. Cada navegador tiene sus propios datos. Esta versión carece de cuentas reales y sincronización entre dispositivos.
 
-Este repositorio contiene la compilación que sirve GitHub Pages. El código fuente se mantiene en el repositorio privado de SIEM Reportes. Versión de origen: `b95f7d19f21f9a43cfa2543dcd83dd2600d98540`.
+Este repositorio contiene la compilación que sirve GitHub Pages. El código fuente se mantiene en el repositorio privado de SIEM Reportes. Versión de origen: `59b45200eb988b6a478a81f3055cecbe2563d003`.
 
 Para actualizar la publicación, genera una nueva compilación desde el repositorio de origen con Flutter.
 
