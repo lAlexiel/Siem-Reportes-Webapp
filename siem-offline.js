@@ -1,4 +1,4 @@
-const version = "df1baed3341b3f5431a5";
+const version = "2e3ca05de5adce12f8dc";
 const files = [
   [
     "assets/AssetManifest.bin",
@@ -14,7 +14,7 @@ const files = [
   ],
   [
     "assets/NOTICES",
-    "sha256-rfV7W1ej4CsHIR59rTCNemaGS4HToSRf3CzvhVLqiP8="
+    "sha256-t26llp7vIgC2iodyWlFv/xD+LtrCIqCyz/sbBEGOlcQ="
   ],
   [
     "assets/assets/fonts/LICENSE_LIBERATION",
@@ -38,7 +38,7 @@ const files = [
   ],
   [
     "assets/fonts/MaterialIcons-Regular.otf",
-    "sha256-rPG0PtY2xgNPXcjxFtIroTCoWpfQXsUe8mjTqg4/7y4="
+    "sha256-fNmdRJ2k67Z2dPuh2wvWtXKN5nnpd1xvH/qphzkuky8="
   ],
   [
     "assets/fonts/fallback/Roboto-Regular.ttf",
@@ -114,7 +114,7 @@ const files = [
   ],
   [
     "main.dart.js",
-    "sha256-4SXaDGzMp+lMxeoqTLGeIS1wTLygvORUxJ3G10E9gPc="
+    "sha256-SXu+QqeFPCzRjn7DuVAsU3ov+GRofByrdTdL/z3IbF0="
   ],
   [
     "manifest.json",
